@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>今天穿什麼？天氣穿搭板</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Press+Start+2P&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <header id="pageHeader" class="header">
+            <div class="header-top">
+                <span id="cityThemeIcon" class="pixel-chip">🌬️ HSINCHU</span>
+                <span class="title-badge">WEATHER GUIDE</span>
+                <span class="pixel-chip">★ TODAY</span>
+            </div>
+            <h1>今天穿什麼？</h1>
+            <p class="subtitle">窗外的天氣～就像是你多變的表情</p>
+        </header>
+
+        <section class="card control-card">
+            <div class="tape">LOCATION</div>
+            <div class="controls">
+                <select id="citySelect">
+                    <option value="24.8066,120.9686">新竹市</option>
+                    <option value="25.0330,121.5654">台北市</option>
+                    <option value="25.0120,121.4657">新北市</option>
+                    <option value="24.1477,120.6736">台中市</option>
+                    <option value="22.9999,120.2269">台南市</option>
+                    <option value="22.6273,120.3014">高雄市</option>
+                    <option value="23.9739,120.9820">南投縣</option>
+                    <option value="24.7570,121.7530">宜蘭縣</option>
+                </select>
+                <button id="checkBtn" class="btn btn-primary">🔍 查看今日穿搭</button>
+                <button id="gpsBtn" class="btn btn-sub">📍 用我目前位置</button>
+            </div>
+            <div id="statusText" class="status-text">正在載入天氣...</div>
+        </section>
+
+        <section id="weatherBanner" class="card weather-banner">
+            <div class="weather-main">
+                <div id="weatherIcon" class="weather-icon">🌤️</div>
+                <div>
+                    <h2 id="cityName">新竹市</h2>
+                    <div id="tempDisplay" class="temp-big">--°C</div>
+                    <div id="weatherDesc" class="weather-desc">讀取中...</div>
+                </div>
+            </div>
+            <div class="weather-stats">
+                <div class="stat-box"><span>體感溫度</span><strong id="feelsLike">--°C</strong></div>
+                <div class="stat-box"><span>降雨機率</span><strong id="rainProb">--%</strong></div>
+                <div class="stat-box"><span>風速</span><strong id="windSpeed">-- km/h</strong></div>
+            </div>
+        </section>
+
+        <main id="outfitGrid" class="outfit-grid">
+            <div class="note-card note-yellow">
+                <div class="note-tag">TOP</div>
+                <h3>👕 上身 / 發熱衣</h3>
+                <p id="topAdvice">正在為你配衣服中...</p>
+            </div>
+            <div class="note-card note-mint">
+                <div class="note-tag">BOTTOM</div>
+                <h3>👖 下身</h3>
+                <p id="bottomAdvice">正在為你配衣服中...</p>
+            </div>
+            <div class="note-card note-blue">
+                <div class="note-tag">OUTER</div>
+                <h3>🧥 外套層數</h3>
+                <p id="outerAdvice">正在為你配衣服中...</p>
+            </div>
+            <div class="note-card note-pink">
+                <div class="note-tag">ITEM</div>
+                <h3>🎒 地區提醒 / 配件</h3>
+                <p id="itemAdvice">正在為你配衣服中...</p>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
